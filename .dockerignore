@@ -1,0 +1,10 @@
+.env
+.git
+.venv/
+.venv-local/
+.bot-work/
+.bot.pid
+*.log
+**/__pycache__/
+.pytest_cache/
+dist/

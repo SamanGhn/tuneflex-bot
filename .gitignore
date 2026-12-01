@@ -1,0 +1,13 @@
+.env
+.bot-work/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+
+.venv-local/
+*.log
+.bot.pid
+dist/

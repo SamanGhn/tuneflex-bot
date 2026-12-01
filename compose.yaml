@@ -1,0 +1,12 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - bot-work:/app/.bot-work
+
+volumes:
+  bot-work:
+
